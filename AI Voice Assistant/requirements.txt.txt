@@ -1,0 +1,12 @@
+speechrecognition
+pyttsx3
+pyaudio
+pyautogui
+opencv-python
+numpy
+requests
+pillow
+matplotlib
+playsound
+pyinstaller
+
